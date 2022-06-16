@@ -41,7 +41,7 @@
     - Sintaxis compleja.
     - Problemas de migración de las versiones anteriores.
   - ORM: Redux-ORM-angular
-  - Instalación: se lo puede instalar utilizando el sistema de gestión de paquetes de Python PIP con el siguiente comando: **npm i @angular/cli**
+  - Instalación: se lo puede instalar utilizando el sistema de gestión de paquetes de Node Js npm con el siguiente comando: **npm i @angular/cli**
   - Documentación Oficial: https://angular.io
 
 Bibliografía:
